@@ -8,7 +8,7 @@
  * injected faces, so one handle serves any session.
  */
 
-import { MenuItemButton, IconSettingsOutlineRegular, Modal, Button } from '@deepseek-ai/dsh-client-ui-primitives'
+import { MenuItemButton, IconSettingsOutlineRegular, Modal, Button } from '@deepseek-ai/dsh-client-ui-primitives/client'
 // Type-only: pulls the session-menu SlotMap merge (owner props, menu-open hook).
 import type {} from '@deepseek-ai/dsh-client-ui-workspace/client'
 import type { HostObservable, InjectFace, PropsLocale, PropsRuntime } from '@deepseek-ai/dsh-client-ui-slots'

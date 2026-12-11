@@ -35,7 +35,7 @@ dsh plugin --profile market add 'git+https://github.com/winterhuan/dsh-project-d
 
 ### 安装到 profile
 
-先构建本仓库，再把本地 bundle 安装进已有的 DSH web profile。把 `project-default-mode` 换成你的 profile 名。
+先基于 DSH `0.2.3-alpha.4` 构建本仓库，再把本地 bundle 安装进已有的 DSH web profile。把 `project-default-mode` 换成你的 profile 名。
 
 ```text
 dsh plugin --profile project-default-mode add ./packages/winterhuan/project-default-mode
@@ -81,7 +81,7 @@ Host 半边（[src/index.ts](src/index.ts)）声明 volatile 的 `rules` 配置�
 
 - [仓库构建与浏览器验证](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/HANDOFF.md)
 - [项目默认模式子系统](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/docs/subsystems/project-default-mode.zh.md)
-- [Agent preset 注册表](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.2-rc.5/packages/preset/agent-preset-registry/README.md)
+- [Agent preset 注册表](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.4/packages/preset/agent-preset-registry/README.md)
 
 -----
 

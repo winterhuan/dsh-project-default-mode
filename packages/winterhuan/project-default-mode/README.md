@@ -35,7 +35,7 @@ Replace `market` with the name of your existing DSH profile.
 
 ### Install into a profile
 
-Build this repository, then add the local bundle to an existing DSH web profile. Replace `project-default-mode` with your profile name.
+Build this repository against DSH `0.2.3-alpha.4`, then add the local bundle to an existing DSH web profile. Replace `project-default-mode` with your profile name.
 
 ```text
 dsh plugin --profile project-default-mode add ./packages/winterhuan/project-default-mode
@@ -81,7 +81,7 @@ Tests cover which creations adopt a project default, failure containment, rule r
 
 - [Repository build and browser verification](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/HANDOFF.md)
 - [Per-project default mode subsystem](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/docs/subsystems/project-default-mode.md)
-- [Agent preset registry](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.2-rc.5/packages/preset/agent-preset-registry/README.md)
+- [Agent preset registry](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.2.3-alpha.4/packages/preset/agent-preset-registry/README.md)
 
 -----
 

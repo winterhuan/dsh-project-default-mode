@@ -15,7 +15,7 @@ import { SessionId } from '@deepseek-ai/dsh-session'
 import * as Persistence from '@deepseek-ai/dsh-session-persistence-jsonl'
 import Subagents from '@deepseek-ai/dsh-subagent'
 import * as Spawn from '@deepseek-ai/dsh-subagent-spawn-in-process'
-// Type-only: the tools service merge for `ctx.tools.schemas`.
+// Type-only: the tools service merge for `ctx.tools.getAll`.
 import type {} from '@deepseek-ai/dsh-tools'
 import { mkdtemp, realpath, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
@@ -108,7 +108,7 @@ describe('project default mode in a real composition', () => {
       expect(ctx.agentPresets.composedPreset(agent.ctx)).toBe('student')
       expect(ctx.sessionProjections.stateOf(agent.session, 'agentPreset')).toBe('student')
     })
-    const tools = ctx.tools.schemas(agent).map(row => row.name)
+    const tools = ctx.tools.getAll(agent).map(row => row.name)
     expect(tools).toContain('student')
     expect(tools).not.toContain('standard')
     expect(tools).not.toContain('subagent')
@@ -120,7 +120,7 @@ describe('project default mode in a real composition', () => {
     test.onTestFinished(() => rm(elsewhere, { recursive: true, force: true }))
     const agent = await createSession(ctx, 'unruled', elsewhere)
     expect(ctx.agentPresets.composedPreset(agent.ctx)).toBe('standard')
-    expect(ctx.tools.schemas(agent).map(row => row.name)).toEqual(expect.arrayContaining(['standard', 'subagent']))
+    expect(ctx.tools.getAll(agent).map(row => row.name)).toEqual(expect.arrayContaining(['standard', 'subagent']))
   })
 
   it('re-asserts the project preset when a blank session falls back to the global default', async (test) => {
