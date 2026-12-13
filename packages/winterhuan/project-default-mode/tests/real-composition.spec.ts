@@ -53,7 +53,7 @@ async function compose(test: TestContext, rules: readonly ProjectDefaultRule[]):
   ctx.loader.builtins.group = Group
   await mountAgentLoopTestDependencies(ctx, { workingDirectory: true, systemPrompt: { personaPrefix: '' } })
   await ctx.plugin(Persistence, { root: join(directory, 'sessions'), compression: 'none' })
-  await ctx.plugin(AgentLoop, { agents: [] })
+  await ctx.plugin(AgentLoop)
   await ctx.plugin(Subagents)
   await ctx.plugin(Spawn, { providerName: 'spawn' })
   await ctx.plugin(AgentPresets, { default: 'standard' })
