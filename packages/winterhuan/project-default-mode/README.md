@@ -79,7 +79,7 @@ Tests cover which creations adopt a project default, failure containment, rule r
 <a id="further-exploration"></a>
 ## Further Exploration
 
-- [Repository build and browser verification](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/HANDOFF.md)
+- [Repository build and browser verification](https://github.com/winterhuan/dsh-creative/blob/develop/docs/developer/workspace.md)
 - [Per-project default mode subsystem](https://github.com/winterhuan/dsh-creative/blob/upstream-conventions/docs/subsystems/project-default-mode.md)
 - [Agent preset registry](https://github.com/deepseek-ai/deepseek-harness/blob/dsh-v0.3.0-rc.2/packages/preset/agent-preset-registry/README.md)
 
