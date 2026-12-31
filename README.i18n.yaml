@@ -3,5 +3,5 @@
 # After editing either side, bring the other along and re-record with:
 #   pnpm run verify-translation-pairing --write README.md
 /winterhuan-dsh-project-default-mode:
-  en: 713857e385894b18
-  zh: 4643a22791ea7846
+  en: 5ffe93a3750f1b74
+  zh: 3984102973ea58c3
